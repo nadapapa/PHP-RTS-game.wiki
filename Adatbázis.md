@@ -29,10 +29,10 @@ MySQL
 
 - id
 - name
-- coord_x
-- coord_y
+- x - *x koordináta*
+- y - *y koordináta*
 - population
-- owner - a tulajdonos felhasználó id-je*
+- owner - *a tulajdonos felhasználó id-je*
 
 
 
