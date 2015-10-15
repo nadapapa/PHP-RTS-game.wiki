@@ -9,6 +9,4 @@ Ezen wiki célja összefoglalni és rendszerbe foglalni az eddig felmerült ötl
         - görögök
     - nyersanyagok
 * **Technikai infók**
-    - nyelv, keretrendszer
-    - adatbázis
-    - egyéb
+    - [adatbázis](https://github.com/nadapapa/PHP-RTS-game/wiki/Adatb%C3%A1zis)
