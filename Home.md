@@ -3,10 +3,8 @@ Ezen wiki célja összefoglalni és rendszerbe foglalni az eddig felmerült ötl
 
 # Tartalom:
 * **Általános infók**
-    - térkép
+    - [térkép](https://github.com/nadapapa/PHP-RTS-game/wiki/T%C3%A9rk%C3%A9p)
     - népek
-        - rómaiak
-        - görögök
     - nyersanyagok
 * **Technikai infók**
     - [adatbázis](https://github.com/nadapapa/PHP-RTS-game/wiki/Adatb%C3%A1zis)
