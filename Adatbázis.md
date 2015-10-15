@@ -40,8 +40,8 @@ MySQL
 **feladat:** a térkép adatainak tárolása
 
 - id
-- coord_x
-- coord_y
+- x - *x koordináta*
+- y - *y koordináta*
 - type - *Az adott terület típusa egy pozitív egész számmal jelölve. A feloldást a táblához tartozó model osztály tárolja*
 - owner - *A tulajdonos felhasználó id-je*
 
